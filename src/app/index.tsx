@@ -1,14 +1,17 @@
-import { Text, View, StyleSheet } from "react-native";
+import { useRouter } from "expo-router";
+import { Text, View, StyleSheet, TouchableOpacity } from "react-native";
 
 export default function Index() {
+  const navigator = useRouter();
   return (
     <View style={styles.container}>
       <Text>let stack</Text>
-      <View>
-        <Text>go to home</Text>
-      </View>
-      
+     
+      <TouchableOpacity onPress={() => navigator.push("/Home")}>
+          <Text>go to home</Text> 
+      </TouchableOpacity>
     </View>
+  
   );
 }
 

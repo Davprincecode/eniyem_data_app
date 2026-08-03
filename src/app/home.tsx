@@ -1,14 +1,7 @@
-import { Text, View } from 'react-native'
-import React, { Component } from 'react'
+import React from 'react'
 
-export class home extends Component {
-  render() {
-    return (
-      <View>
-        <Text>home</Text>
-      </View>
-    )
-  }
+export default function Home() {
+  return (
+    <div>Home</div>
+  )
 }
-
-export default home
